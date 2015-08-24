@@ -55,19 +55,41 @@ Class participation is required in this course. You are expected to give constru
 |15|Dec. 10|Lab: work day|
 |Finals|Dec. 14|Final presentations!|
 
-##Milestones and due dates
-|Date|Assignment Due by 11:59 p.m. (Central)|
-|---|---|
-|Aug. 27|Slack and Github|
-|Sept. 10|User testing|
-|Sept. 22|Met with group and created #Group-Channel|
-|Oct. 1|Creative brief|
-|Oct. 13|Sketches|
-|Oct. 20|Prototypes|
-|Oct. 27|index.html with body copy|
-|Nov. 3|Second page|
-|Nov. 10|Basic styling (grid, typography)|
-|Nov. 16|Basic styling (colors, links)|
-|Nov. 29|Basic styling (theme)|
-|Dec. 1|Presentations (first draft)|
-|Dec. 3|Presentations (first draft)|
+### Milestones and due dates
+
+|--Date--|Assignment Due by 11:59 p.m. (Central)|Points|
+|--------|--------------------------------------|------|
+|Aug. 27|Slack and Github|20|
+|Sept. 10|User testing|40|
+|Sept. 22|Met with group and created #Group-Channel|20|
+|Oct. 1|Creative brief|100|
+|Oct. 8|Sketches (roughs)|20|
+|Oct. 13|Sketches (finals)|40|
+|Oct. 20|Storyboards (roughs)|20|
+|Oct. 22|Storyboards (finals)|100|
+|Oct. 27|index.html with body copy|40|
+|Nov. 3|Second page|100|
+|Nov. 10|Basic styling (grid, typography)|40|
+|Nov. 17|Basic styling (colors, links)|20|
+|Nov. 30|Basic styling (theme)|40|
+|Dec. 1|Critiques (first class)|40|
+|Dec. 3|Critiques (second class)|n/a|
+
+### Grade breakdown
+
+|Task|Points|% of Grade|
+|--------|--------------------------------------|------|
+|Assignments|660|44%|
+|Feedback check-in|60|0.4%|
+|Group evaluations|80|0.5%|
+|Class participation and attendance|200|13%|
+|Final project|500|33%|
+|Total points available|1,500|100%|
+
+#### Attendance
+Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, I will *not* take time to re-explain course material outside of class (legitimate excuses aside).
+
+Note: the final is a huge part of your grade. If you do well on the assignments leading up to it, you will most likely do well in this course.
+
+#### Extra credit
+This course will have two, small extra credit assignments. I'm still determining what that will be. I'll keep you posted and will notify the entire class when it's decided.
