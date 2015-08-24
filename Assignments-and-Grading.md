@@ -1,48 +1,35 @@
-**Usability Assignment**
+## Overview
+This will be the easiest 20 points of the semester. Slack, Github and Atom are industry tools that we will be using in this course.
 
-Due TBA at class time 
+### Due Date
+This will be due by 11:59 p.m. on Thursday, Aug. 27. If you get stuck at any part, please reach out.
 
-Watch this video: https://www.youtube.com/watch?v=QckIzHC99Xc
+### Part 1: Github
 
-Next pick a local website to test. No need to try to pick one with huge problems — you'll find issues with any site. This doesn't need to be a journalism site.
+1. Make a [Github](https://github.com/join) account\*
+2. [Watch](![How to watch a repository](http://i.imgur.com/o6IQLkN.png)) this repository
+3. Download [Github Desktop](https://desktop.github.com)
 
-Make a list of reasons people would visit that site on their own, then break those down into three tasks your participants will attempt to complete. Write scenarios around those tasks that you'll print out and hand to the participant.
+\**Already have a Github account? Awesome. No need to make another one, just use the one you already have.*
 
-This must be a local site — something that's in business within 50 miles of Columbia. 
+Be sure to choose a username that won't embarrass you in 5 years. Should you choose to go into design / development, you'll probably build upon this account.
 
-Recruit three participants. They can be students/friends, but not people from this class. Do the test in a place they feel comfortable, preferably on their own computer.
+### Part 2: Slack
 
-I suggest you make an audio recording of the tests. It allows you to focus on observing the process and keeping the test moving, without being concerned that you'll miss something. But if you have faith in your note-taking skills and multitasking and want to wing it, that's fine.
+1. Check your student email
+1. Find email invite: "Rob has invited you to join J4502 Slack!"
+1. Make an account
+1. If you have a Mac, I highly recommend [downloading](https://slack.com/apps) their Mac App.
+1. Make sure to fill out your first and last name.
+1. Add a profile picture
+1. Introduce yourself on the #hello-world channel:
 
-First, get the participants talking. It may help to follow Krug's script found here (PDF download): http://www.sensible.com/Downloads/test-script.pdf 
+* Where you're from
+* What you're studying
+* What you hope to get out of this course
+* If you could automate one thing in your life, what would you choose?
+* Github username
 
-Find out participants' age and job. Have them describe to you their Internet usage — what they mostly do online, and how many hours per day or week they typically spend. Make sure they understand there aren't right or wrong answers, and that they're doing you (and the site) a favor. Then show them the home page and ask them to tell you what they think the purpose of the site is, what they'd likely click on and why, if anything confuses them, etc. They're not clicking at this point, just looking around and thinking out loud. Use your interview skills to stay neutral, not guiding their answers or experience.
-Then, give them the three tasks to do. Hand them the scenario you typed up. Each task should take at least a few steps (not just a one-click answer). Record where they seem to get confused, how long the task takes them, what observations they have along the way. Avoid having them use the search option.
-After they're done with the tasks, go through your notes and see if anything needs followup.
- 
-Here's what you'll turn in:
+### Part 3: Accept invite to J4502 Organization
 
-1. A short description of the site (including a url, of course). Tell me why you chose it and how you guess most people use it. **5 POINTS**
-
-2. Your tasks/scenarios: The same for each participant. **10 POINTS**
-
-3. Completed Usability Report Summary form. **60 POINTS**
-
-This includes:
-
-* Demographic info: gender, age, profession, average time per week using the Internet and most common tasks performed online.
-
-* The operating system and browser, including versions, used for the test.
-
-* Observations from your notes: home page observations, task one, task two, etc. Include the time it took to complete each task, and any issues that came up.
-
-4. A synthesis of the three tests, describing the top three to five problems you'd recommend as needing attention, based on the three sessions. Address how these problems could be fixed. **25 POINTS**
-
-5. A report, in the form of a letter to be given to the organization, written conversationally and in a way that will not provoke defensiveness. Make it clear you didn't choose their site because it had problems, but because ___________ (whatever made you choose it). Summarize what you asked users to do and what you found. Use screenshots to illustrate your points. **25 POINTS**
- 
-You'll hand in a printed copy at the beginning of class on TBA, and then present your findings in class. 
-
-**125 points total**
- 
-**Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
-
+Once you've sent me your Github username, I'll add you to the this Organization. You'll receive an email notification. Once you've joined, I'll be able to give you credit for this assignment. :+1:
