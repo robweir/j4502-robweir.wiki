@@ -70,7 +70,7 @@ Class participation is required in this course. You are expected to give constru
 |Oct. 27|index.html with body copy|40|
 |Nov. 3|Second page|100|
 |Nov. 10|Basic styling (grid, typography)|40|
-|Nov. 17|Basic styling (colors, links)|20|
+|Nov. 17|Basic styling (colors, links)|40|
 |Nov. 30|Basic styling (theme)|40|
 |Dec. 1|Critiques (first class)|40|
 |Dec. 3|Critiques (second class)|n/a|
