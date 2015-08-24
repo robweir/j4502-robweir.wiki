@@ -53,7 +53,7 @@ Class participation is required in this course. You are expected to give constru
 |14|Dec. 3|Presentations (1st Draft)|
 |15|Dec. 8|Lab: One-on-one feedback|
 |15|Dec. 10|Lab: work day|
-|Finals|Dec. 14|Final presentations!|
+|Finals|Dec. 16|Final presentations!|
 
 ### Milestones and due dates
 
