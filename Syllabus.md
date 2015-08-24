@@ -56,21 +56,21 @@ Class participation is required in this course. You are **expected** to give con
 
 |--Date--|Assignment Due by 11:59 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
-|Aug. 27|Slack and Github|20|
-|Sept. 10|User testing|40|
-|Sept. 22|Met with group and created #Group-Channel|20|
-|Oct. 1|Creative brief|100|
-|Oct. 8|Sketches (roughs)|20|
-|Oct. 13|Sketches (finals)|40|
-|Oct. 20|Storyboards (roughs)|20|
-|Oct. 22|Storyboards (finals)|100|
-|Oct. 27|index.html with body copy|40|
-|Nov. 3|Second page|100|
-|Nov. 10|Basic styling (grid, typography)|40|
-|Nov. 17|Basic styling (colors, links)|20|
-|Nov. 30|Basic styling (theme)|40|
-|Dec. 1|Critiques (first class)|40|
-|Dec. 3|Critiques (second class)|n/a|
+|Aug. 26|Slack and Github|20|
+|Sept. 9|User testing|40|
+|Sept. 21|Met with group and created #Group-Channel|20|
+|Sept. 30|Creative brief|100|
+|Oct. 7|Sketches (roughs)|20|
+|Oct. 12|Sketches (finals)|40|
+|Oct. 19|Storyboards (roughs)|20|
+|Oct. 21|Storyboards (finals)|100|
+|Oct. 26|index.html with body copy|40|
+|Nov. 2|Second page|100|
+|Nov. 9|Basic styling (grid, typography)|40|
+|Nov. 16|Basic styling (colors, links)|20|
+|Nov. 29|Basic styling (theme)|40|
+|Nov. 30|Critiques (first class)|40|
+|Dec. 2|Critiques (second class)|n/a|
 
 ### Grade breakdown
 
