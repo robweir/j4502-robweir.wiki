@@ -1,0 +1,69 @@
+**Welcome to J4502 (Tuesday/Thursday)!**
+
+I'm glad to have each of you in the class. This course will be very fast-paced and lectures will build on the previous ones. Because of this, it's crucial you ask for help if you get confused.
+
+The primary goal of this class is to teach you the web design process, start to finish. The class is structured differently than it has been in the past; it's been completely overhauled and updated. 
+
+Major questions you'll learn to ask (and answer) in this class include: 
+
+*why* you're building something
+*what* problems it solves
+*how* to craft an effective solution
+*how* to use web standards and progressive enhancement to deliver a solution to the largest possible audience
+
+**Feedback**
+
+Class participation is required in this course. You are expected to give constructive design feedback to your peers.
+
+Course schedule
+
+Week	--Date--	Topic
+1	Aug. 24	Lecture: Intro to course, review syllabus and go over course expectations.
+1	Aug. 26	Lecture: Websites 101
+2	Aug. 31	Lecture: User-centered design, who we build for and why.
+2	Sept. 2	Lecture: UCD Part 2
+3	Sept. 7	No class. (Labor Day Holiday) Enjoy it! :fallen_leaf:
+3	Sept. 9	Lab: Usability assignment
+4	Sept. 14	Introduce semester project options + grading rubric.
+4	Sept. 16	Lecture: Accessibility (Teams Assigned)
+5	Sept. 21	TBD
+5	Sept. 23	TBD
+6	Sept. 28	Lab: Work on creative brief
+6	Sept. 30	Lecture: Intro to Prototyping
+7	Oct. 5	Lecture: Mobile design best practices
+7	Oct. 7	Lab: Prototyping work day
+8	Oct. 12	Lecture: Storyboards
+8	Oct. 14	Lab: Storyboards work day
+9	Oct. 19	Lecture: Web Standards
+9	Oct. 21	Lecture: Website Basics: Structure
+10	Oct. 26	Lecture: Website Basics: Navigation
+10	Oct. 28	Lecture: Intro to CSS
+11	Nov. 2	Lecture: CSS continued
+11	Nov. 4	Lecture: Debugging in the inspector
+12	Nov. 9	Lab: Styling
+12	Nov. 11	Lab: Styling
+13	Nov. 16	Lecture: TBD
+13	Nov. 18	Lecture: TBD
+14	Nov. 23	No class for Thanksgiving Break. Enjoy it! :poultry_leg:
+14	Nov. 25	No class for Thanksgiving Break. Enjoy it! :poultry_leg:
+15	Nov. 30	Presentations (1st Draft)
+15	Dec. 2	Presentations (1st Draft)
+16	Dec. 7	Lab: One-on-one feedback
+16	Dec. 9	Lab: work day
+Finals	Dec. 14	Final presentations!
+Milestones and due dates
+
+--Date--	Assignment Due by 11:59 p.m. (Central)
+Aug. 26	Slack and Github
+Sept. 9	User testing
+Sept. 21	Met with group and created #Group-Channel
+Sept. 30	Creative brief
+Oct. 12	Sketches
+Oct. 19	Prototypes
+Oct. 26	index.html with body copy
+Oct. 2	Second page
+Nov. 9	Basic styling (grid, typography)
+Nov. 16	Basic styling (colors, links)
+Nov. 29	Basic styling (theme)
+Nov. 30	Presentations (first draft)
+Dec. 2	Presentations (first draft)
