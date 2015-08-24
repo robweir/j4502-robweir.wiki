@@ -19,7 +19,7 @@ Class participation is required in this course. You are expected to give constru
 
 ##Course schedule
 
-|Week|--Date--|Topic|
+|Week|Date|Topic|
 |---|---|---|
 |1|Aug. 25|Lecture: Intro to course, review syllabus and go over course expectations.|
 |1|Aug. 27|Lecture: Websites 101|
@@ -56,18 +56,18 @@ Class participation is required in this course. You are expected to give constru
 |Finals|Dec. 14|Final presentations!|
 
 ##Milestones and due dates
-
---Date--	Assignment Due by 11:59 p.m. (Central)
-Aug. 26	Slack and Github
-Sept. 9	User testing
-Sept. 21	Met with group and created #Group-Channel
-Sept. 30	Creative brief
-Oct. 12	Sketches
-Oct. 19	Prototypes
-Oct. 26	index.html with body copy
-Oct. 2	Second page
-Nov. 9	Basic styling (grid, typography)
-Nov. 16	Basic styling (colors, links)
-Nov. 29	Basic styling (theme)
-Nov. 30	Presentations (first draft)
-Dec. 2	Presentations (first draft)
+|Date|Assignment Due by 11:59 p.m. (Central)|
+|---|---|
+|Aug. 27|Slack and Github|
+|Sept. 10|User testing|
+|Sept. 22|Met with group and created #Group-Channel|
+|Oct. 1|Creative brief|
+|Oct. 13|Sketches|
+|Oct. 20|Prototypes|
+|Oct. 27|index.html with body copy|
+|Nov. 3|Second page|
+|Nov. 10|Basic styling (grid, typography)|
+|Nov. 16|Basic styling (colors, links)|
+|Nov. 29|Basic styling (theme)|
+|Dec. 1|Presentations (first draft)|
+|Dec. 3|Presentations (first draft)|
