@@ -1,3 +1,5 @@
+#Github and Slack assignment
+
 ## Overview
 This will be the easiest 20 points of the semester. Slack, Github and Atom are industry tools that we will be using in this course.
 
