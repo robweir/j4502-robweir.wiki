@@ -55,6 +55,13 @@ Class participation is required in this course. You are expected to give constru
 |15|Dec. 10|Lab: work day|
 |Finals|Dec. 16|Final presentations!|
 
+### Readings 
+
+|--Date--|--------Link or Book/Chapter----------|
+|--------|--------------------------------------|
+|W1D1|http://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/|
+|W2D1|https://medium.com/@monteiro/what-is-a-designer-94ac32ff92d0|
+
 ### Milestones and due dates
 
 |--Date--|Assignment Due by 11:59 p.m. (Central)|Points|
