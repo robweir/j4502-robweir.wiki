@@ -57,7 +57,7 @@ Class participation is required in this course. You are expected to give constru
 
 ### Readings 
 
-|--Date--|--------Link or Book/Chapter----------|
+|--Date--|Link or Book/Chapter|
 |--------|--------------------------------------|
 |W1D1|http://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/|
 |W2D1|https://medium.com/@monteiro/what-is-a-designer-94ac32ff92d0|
