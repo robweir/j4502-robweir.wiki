@@ -62,6 +62,7 @@ Class participation is required in this course. You are expected to give constru
 |W1D1|http://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/|
 |W2D2|https://medium.com/@monteiro/what-is-a-designer-94ac32ff92d0|
 |W2D2|http://idlewords.com/talks/web_design_first_100_years.htm|
+|W3D1|https://medium.com/matter/the-web-we-have-to-save-2eb1fe15a426| 
 
 ### Milestones and due dates
 
