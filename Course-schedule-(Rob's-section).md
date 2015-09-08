@@ -64,6 +64,8 @@ Class participation is required in this course. You are expected to give constru
 |W2D2|http://idlewords.com/talks/web_design_first_100_years.htm|
 |W3D1|https://medium.com/matter/the-web-we-have-to-save-2eb1fe15a426| 
 |W3D1|http://cole007.net/blog/152/the-slow-web|
+|W3D2|http://alistapart.com/article/interviewing-humans|
+|W3D2|https://www.youtube.com/watch?v=QckIzHC99Xc|
 
 ### Milestones and due dates
 
