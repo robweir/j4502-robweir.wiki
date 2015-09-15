@@ -27,9 +27,9 @@ Class participation is required in this course. You are expected to give constru
 |2|Sept. 3|Lecture: UCD Part 2|
 |3|Sept. 8|Introduction to usability|
 |3|Sept. 10|Lab: Usability assignment|
-|4|Sept. 15|Introduce semester project options + grading rubric.|
-|4|Sept. 17|Lecture: Accessibility (Teams Assigned)|
-|5|Sept. 22|TBD|
+|4|Sept. 15|Continue usability assignment|
+|4|Sept. 17|Introduce semester project options + grading rubric.|
+|5|Sept. 22|Lecture: Accessibility (Teams Assigned)|
 |5|Sept. 24|TBD|
 |6|Sept. 29|Lab: Work on creative brief|
 |6|Oct. 1|Lecture: Intro to Prototyping|
