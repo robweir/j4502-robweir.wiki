@@ -66,6 +66,7 @@ Class participation is required in this course. You are expected to give constru
 |W3D1|http://cole007.net/blog/152/the-slow-web|
 |W3D2|http://alistapart.com/article/interviewing-humans|
 |W3D2|https://www.youtube.com/watch?v=QckIzHC99Xc|
+|W4D2|http://teamtreehouse.com/library/accessibility (complete web course, ~30 minutes)|
 
 ### Milestones and due dates
 
