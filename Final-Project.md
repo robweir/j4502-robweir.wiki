@@ -28,6 +28,6 @@ Take a concept and translate it into a fluid, easy-to-use and beautiful experien
 |2016 Elections|Missourian|Create a feature section for the upcoming 2016 elections.|Page for comparing candidates, a quiz to see which politician you align with, interactive map|
 |Editor / Staff Hub|Missourian|Create a place where people can learn more about Missourian staff and submit questions/story ideas.|Redesign the bio page, sort/filter by beat, see index of submitted questions.|
 |My Life, My Town|Missourian (possibly KBIA)|Create a site that showcases the multimedia documentaries of young people living in rural Missouri towns.|Topic / filtering, archive pages, photo gallery|
-|Your idea!|?|Create x for x.|How will you implement this?|
+|CoMo Public History Project|?|Create a site to house a public history project that's coming out of a course elsewhere at the university.|Photos, video, slideshows, text, possibly living history interviews.|
 
 We'd love to hear any ideas you'd like to choose. You'll be expected to convince us on why we should let you. Do your research, pitch a strong case and you'll have a stronger likelihood of getting it approved.
