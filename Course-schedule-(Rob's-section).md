@@ -57,7 +57,7 @@ Class participation is required in this course. You are expected to give constru
 
 ### Readings 
 
-|--Date--|Link or Book/Chapter|
+|Date|Link or Book/Chapter|
 |--------|--------------------------------------|
 |W1D1|http://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/|
 |W2D2|https://medium.com/@monteiro/what-is-a-designer-94ac32ff92d0|
@@ -66,7 +66,8 @@ Class participation is required in this course. You are expected to give constru
 |W3D1|http://cole007.net/blog/152/the-slow-web|
 |W3D2|http://alistapart.com/article/interviewing-humans|
 |W3D2|https://www.youtube.com/watch?v=QckIzHC99Xc|
-|W4D2|http://teamtreehouse.com/library/accessibility (complete web course, ~30 minutes)|
+|W5D1|http://teamtreehouse.com/library/accessibility (complete web course, ~30 minutes)|
+|W5D1|Zeldman and Marcotte, chapter 14|
 
 ### Milestones and due dates
 
