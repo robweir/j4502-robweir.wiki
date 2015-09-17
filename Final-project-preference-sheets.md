@@ -1,6 +1,6 @@
 ##Choose your own adventure
 
-Here's where you'll tell us what you prefer to work on this semester. To review, your project options can be found here(link to come). Rate your preferences below, and email it to hello@emilypstewart.com and weirr@missouri.edu by (date). 
+Here's where you'll tell us what you prefer to work on this semester. To review, your project options can be found [here](https://github.com/robweir/j4502-robweir/wiki/Final-Project). Rate your preferences below, and email it to hello@emilypstewart.com and weirr@missouri.edu by Sunday at 11:59 p.m.
 
 List your preferences choices for projects below: 
 
