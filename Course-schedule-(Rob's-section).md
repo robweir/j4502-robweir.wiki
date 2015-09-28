@@ -31,8 +31,8 @@ Class participation is required in this course. You are expected to give constru
 |4|Sept. 17|Introduce semester project options + grading rubric.|
 |5|Sept. 22|Lecture: Accessibility (Teams Assigned)|
 |5|Sept. 24|TBD|
-|6|Sept. 29|Lab: Work on creative brief|
-|6|Oct. 1|Lecture: Intro to Prototyping|
+|6|Sept. 29|Lecture: Intro to Prototyping|
+|6|Oct. 1|Lab: Work on creative brief|
 |7|Oct. 6|Lecture: Mobile design best practices|
 |7|Oct. 8|Lab: Prototyping work day|
 |8|Oct. 13|Lecture: Storyboards|
