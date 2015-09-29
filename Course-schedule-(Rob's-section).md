@@ -68,6 +68,8 @@ Class participation is required in this course. You are expected to give constru
 |W3D2|https://www.youtube.com/watch?v=QckIzHC99Xc|
 |W5D1|http://teamtreehouse.com/library/accessibility (complete web course, ~30 minutes)|
 |W5D1|Zeldman and Marcotte, chapter 14|
+|W6D2|http://teamtreehouse.com/library/rapid-website-prototyping|
+|W6D2|http://teamtreehouse.com/library/mockups-for-responsive-design|
 
 ### Milestones and due dates
 
