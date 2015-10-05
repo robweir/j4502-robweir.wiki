@@ -33,8 +33,8 @@ Class participation is required in this course. You are expected to give constru
 |5|Sept. 24|TBD|
 |6|Sept. 29|Lecture: Intro to Prototyping|
 |6|Oct. 1|Lab: Work on creative brief|
-|7|Oct. 6|Lecture: Mobile design best practices|
-|7|Oct. 8|Lab: Prototyping work day|
+|7|Oct. 6|Lab: Prototyping work day|
+|7|Oct. 8|Lecture: Mobile design best practices|
 |8|Oct. 13|Lecture: Storyboards|
 |8|Oct. 15|Lab: Storyboards work day|
 |9|Oct. 20|Lecture: Web Standards|
