@@ -70,8 +70,8 @@ Class participation is required in this course. You are expected to give constru
 |W5D1|Zeldman and Marcotte, chapter 14|
 |W6D2|http://teamtreehouse.com/library/rapid-website-prototyping|
 |W6D2|http://teamtreehouse.com/library/mockups-for-responsive-design|
-|W7D1||http://www.lukew.com/ff/entry.asp?1944|
-|W7D1|https://stratechery.com/2015/mobile-first/|
+|W7D2||http://www.lukew.com/ff/entry.asp?1944|
+|W7D2|https://stratechery.com/2015/mobile-first/|
 
 ### Milestones and due dates
 
