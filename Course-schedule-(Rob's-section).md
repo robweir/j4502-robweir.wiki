@@ -82,7 +82,7 @@ Class participation is required in this course. You are expected to give constru
 |Sept. 22|Met with group and created #Group-Channel|20|
 |Oct. 1|Creative brief|100|
 |Oct. 9|Sketches (roughs)|20|
-|Oct. 13|Sketches (finals)|40|
+|Oct. 15|Sketches (finals)|40|
 |Oct. 20|Storyboards (roughs)|20|
 |Oct. 22|Storyboards (finals)|100|
 |Oct. 27|index.html with body copy|40|
