@@ -72,6 +72,8 @@ Class participation is required in this course. You are expected to give constru
 |W6D2|http://teamtreehouse.com/library/mockups-for-responsive-design|
 |W7D2|http://www.lukew.com/ff/entry.asp?1944|
 |W7D2|https://stratechery.com/2015/mobile-first/|
+|W9D2|http://teamtreehouse.com/library/git-basics — Watch "Why Version Control Matters" and "Getting Started with Git"|
+|W9D2|http://teamtreehouse.com/library/how-to-make-a-website — Watch the first three items|
 
 ### Milestones and due dates
 
