@@ -74,6 +74,7 @@ Class participation is required in this course. You are expected to give constru
 |W7D2|https://stratechery.com/2015/mobile-first/|
 |W9D2|http://teamtreehouse.com/library/git-basics — Watch "Why Version Control Matters" and "Getting Started with Git"|
 |W9D2|http://teamtreehouse.com/library/how-to-make-a-website — Watch the first three items|
+|W10D2|Zeldman and Marcotte, chapters 3, 4 and 8|
 
 ### Milestones and due dates
 
