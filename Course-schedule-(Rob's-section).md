@@ -87,8 +87,8 @@ Class participation is required in this course. You are expected to give constru
 |Oct. 15|Sketches (finals)|40|
 |Oct. 19|Storyboards (roughs)|20|
 |Oct. 23|Storyboards (finals)|100|
-|Oct. 27|index.html with body copy|40|
-|Nov. 3|Second page|100|
+|TBA|index.html with body copy|40|
+|TBA|Second page|100|
 |Nov. 10|Basic styling (grid, typography)|40|
 |Nov. 17|Basic styling (colors, links)|40|
 |Nov. 30|Basic styling (theme)|40|
