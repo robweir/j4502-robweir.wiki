@@ -112,8 +112,5 @@ Attendance is required. You are allowed to miss 2 class periods before it starts
 
 Note: the final is a huge part of your grade. If you do well on the assignments leading up to it, you will most likely do well in this course.
 
-#### Classroom technology
-OUr class is held in a computer lab, and you are welcome to bring your laptop to class. We will be using computers to work through examples and teach coding. In addition we realize technology can help you follow discussions. You may take notes on my computer, tweet observations of what people around me are saying, save bookmarks to links mentioned and look up answers to questions raised. That’s fine during most of our classes. But if we sense that you’re routinely distracted from what’s going on in class, we’ll call you on it.
-
 #### Extra credit
 This course will have two, small extra credit assignments. I'm still determining what that will be. I'll keep you posted and will notify the entire class when it's decided.
